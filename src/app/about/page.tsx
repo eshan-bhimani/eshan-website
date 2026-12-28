@@ -19,9 +19,9 @@ export default function AboutPage() {
           graduating in May 2028.
         </p>
         <p>
-          This past summer I was a Software Engineer Intern on the Data &amp; AI
-          team at NCR Atleos in Atlanta, building AI agents and Graph RAG
-          systems over enterprise data layers.
+          This summer, I&apos;ll be interning as a software engineer on the
+          Missionforce team at Salesforce in
+          San Francisco. I&apos;m still looking for Spring 2027 internships.
         </p>
         <p>
           I love building things that solve daily inconveniences — products that
@@ -31,10 +31,7 @@ export default function AboutPage() {
           impactful work.
         </p>
         <p>
-          My long-term goal is to start a company in NYC or SF that builds a
-          bridge between AI, tech, and the software development industries. I
-          believe there&apos;s enormous untapped potential at that intersection,
-          and I want to be the one building there.
+          Long term, I want to start a software company in biotech or defense tech.
         </p>
       </div>
 

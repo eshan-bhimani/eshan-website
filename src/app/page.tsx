@@ -45,15 +45,14 @@ export default function Home() {
           threads in Systems &amp; Architecture and Artificial Intelligence.
         </p>
         <p>
-          This summer I was a Software Engineer Intern on the Data &amp; AI team
-          at <span className="font-medium">NCR Atleos</span>, where I built
-          agents and reduced their time to action.
+          This summer, I&apos;ll be interning as a software engineer on the
+          Missionforce team at <span className="font-medium">Salesforce</span> in
+          San Francisco. I&apos;m still looking for Spring 2027 internships.
         </p>
         <p>
-          I&apos;m currently looking for Spring 2027 internships. My
-          interests include AI, software, startups, health &amp; wellness,
+          My interests include AI, software, startups, health &amp; wellness,
           fashion, tennis, poker, and content creation. Long term, I want to
-          start a company at the intersection of AI, technology, and software.
+          start a software company in biotech or defense tech.
         </p>
       </section>
 
