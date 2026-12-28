@@ -46,7 +46,7 @@ export default function Home() {
         </p>
         <p>
           This summer, I&apos;ll be interning as a software engineer on the
-          Missionforce team at <span className="font-medium">Salesforce</span> in
+          Missionforce team at <span className="font-medium">Salesforce</span>{" "}in
           San Francisco. I&apos;m still looking for Spring 2027 internships.
         </p>
         <p>
