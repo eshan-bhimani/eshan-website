@@ -313,6 +313,8 @@ export interface Project {
   userStories?: { feature: string; stories: string }[];
   /** Optional: how you worked — methodology, approach, how doubts were navigated */
   process?: string;
+  /** Public interactive demo, separate from the product site and video. */
+  demo?: string;
   /** Optional: URL to a demo video (YouTube/Loom/Drive share link) */
   video?: string;
   /** Optional override for the video link text (defaults to "Watch demo video →") */
@@ -321,6 +323,28 @@ export interface Project {
 }
 
 export const FEATURED_PROJECTS: Project[] = [
+  {
+    title: "Health Jarvis",
+    slug: "health-jarvis",
+    showOnHomepage: true,
+    date: "2026-12-30",
+    summary:
+      "A local-first Mac dashboard for running, strength training, and recovery.",
+    categories: ["visualization", "swift", "python", "sqlite", "javascript"],
+    description:
+      "A macOS app that brings Google Health workouts, sleep, and heart rate trends into one training log. A resumable Python sync keeps the history available offline.",
+    tags: ["Swift", "WebKit", "Python", "SQLite", "JavaScript"],
+    link: "https://eshan-bhimani.github.io/health-jarvis-info/",
+    github: "https://github.com/eshan-bhimani/health-jarvis-info",
+    demo: "https://eshan-bhimani.github.io/health-jarvis-info/demo.html",
+    whatItIs:
+      "A Swift app with a WebKit dashboard that puts eight weeks of running mileage alongside strength sessions and sleep. I can open a long run to see how my pace changed along the route, then check how my resting heart rate compares with my usual range.",
+    inspiration:
+      "While training for a half marathon and lifting, I wanted to see what else changed during my highest-mileage weeks. Did I still get my strength sessions in? How much did I sleep?",
+    process:
+      "The tricky part was recovering from a download that stopped halfway through. I stored each page of readings and its next-page cursor in one SQLite transaction. If a record fails validation, the whole page rolls back. Replaying it updates existing readings by ID without counting a workout twice. I tested both failure cases and built a browser demo with 120 days of synthetic data and mathematically generated routes so anyone can explore the app without a Google account.",
+    stack: ["Swift", "WebKit", "Python", "SQLite", "JavaScript", "SVG", "Google Health API", "OAuth 2.0", "GitHub Actions"],
+  },
   {
     title: "Overflow",
     slug: "overflow",

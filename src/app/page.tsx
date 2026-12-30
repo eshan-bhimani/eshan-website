@@ -141,6 +141,16 @@ export default function Home() {
                     Live site
                   </a>
                 )}
+                {project.demo && (
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="prose-link"
+                  >
+                    Interactive demo
+                  </a>
+                )}
                 {project.github && (
                   <a
                     href={project.github}

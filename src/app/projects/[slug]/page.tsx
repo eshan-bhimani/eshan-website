@@ -122,7 +122,7 @@ export default async function ProjectPage({
         </p>
       </section>
 
-      {(project.github || project.link || project.video) && (
+      {(project.github || project.link || project.demo || project.video) && (
         <p className="mt-12 flex flex-wrap gap-x-5 text-sm">
           {project.github && (
             <a href={project.github} target="_blank" rel="noopener noreferrer" className="prose-link">
@@ -132,6 +132,11 @@ export default async function ProjectPage({
           {project.link && (
             <a href={project.link} target="_blank" rel="noopener noreferrer" className="prose-link">
               {project.linkLabel ?? "Live site →"}
+            </a>
+          )}
+          {project.demo && (
+            <a href={project.demo} target="_blank" rel="noopener noreferrer" className="prose-link">
+              Interactive demo →
             </a>
           )}
           {project.video && (
