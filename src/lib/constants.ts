@@ -280,8 +280,8 @@ export interface Project {
   title: string;
   /** URL segment for the project's detail page, e.g. /projects/overflow */
   slug: string;
-  /** Whether this project appears in Selected work on the home page */
-  showOnHomepage?: boolean;
+  /** Position in Selected work on the home page. Omit to hide. */
+  homepageOrder?: number;
   /** Ordering and résumé-specific detail for projects featured on the résumé page */
   resumeOrder?: number;
   resumeTitle?: string;
@@ -326,7 +326,7 @@ export const FEATURED_PROJECTS: Project[] = [
   {
     title: "Health Jarvis",
     slug: "health-jarvis",
-    showOnHomepage: true,
+    homepageOrder: 3,
     date: "2026-12-30",
     summary:
       "A local-first Mac dashboard for running, strength training, and recovery.",
@@ -348,7 +348,7 @@ export const FEATURED_PROJECTS: Project[] = [
   {
     title: "Overflow",
     slug: "overflow",
-    showOnHomepage: true,
+    homepageOrder: 4,
     date: "2026-08-01",
     summary:
       "Multi-agent RL environment for autonomous vehicle fleet oversight, built on Meta's OpenEnv.",
@@ -365,7 +365,7 @@ export const FEATURED_PROJECTS: Project[] = [
   {
     title: "Switch",
     slug: "switch",
-    showOnHomepage: true,
+    homepageOrder: 1,
     resumeOrder: 2,
     resumeTitle: "Switch: AI Model Routing Platform",
     resumePeriod: "February 2026",
@@ -516,7 +516,7 @@ export const FEATURED_PROJECTS: Project[] = [
   {
     title: "Polymarket HFT Bot",
     slug: "polymarket-hft-bot",
-    showOnHomepage: true,
+    homepageOrder: 2,
     resumeOrder: 1,
     resumeTitle: "Polymarket HFT Bot: Low Latency Systems",
     resumePeriod: "April 2026",

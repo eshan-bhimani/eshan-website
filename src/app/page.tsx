@@ -9,7 +9,9 @@ import {
 } from "@/lib/constants";
 
 export default function Home() {
-  const featured = FEATURED_PROJECTS.filter((project) => project.showOnHomepage);
+  const featured = FEATURED_PROJECTS
+    .filter((project) => project.homepageOrder !== undefined)
+    .sort((a, b) => a.homepageOrder! - b.homepageOrder!);
 
   return (
     <article className="pt-16 sm:pt-24">

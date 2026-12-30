@@ -86,3 +86,5 @@ Whenever you make progress, fix a bug, discover an architectural detail, or rece
 ## Project links
 
 Use the optional `demo` field for an interactive experience separate from `link` (live site), `github` (public source), and `video`. Both Selected work and the detail page render it.
+
+Set `homepageOrder` on a project to include it in Selected work. The Projects list retains array order and the résumé uses `resumeOrder`.
